@@ -123,7 +123,7 @@ AI_Virtual_keyboard/
 ### 🖥️ Virtual Keyboard Interface
 
 <p align="center">
-<img src="screenshots/keyboard_ui.png" width="850">
+<img src="screenshots/Keyboard_ui.png" width="850">
 </p>
 
 ---
